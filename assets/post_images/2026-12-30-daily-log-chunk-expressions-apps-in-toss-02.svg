@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f7fa"/>
+  <text x="80" y="105" font-family="sans-serif" font-size="48" font-weight="bold" fill="#102a43">하루의 스프린트</text>
+  <text x="80" y="155" font-family="sans-serif" font-size="27" fill="#486581">스프린트 0~3 · 번들 · 등록 양식 · 남은 관문 하나</text>
+  <g font-family="sans-serif">
+    <line x1="110" y1="330" x2="1090" y2="330" stroke="#bcccdc" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="150" cy="330" r="42" fill="#243b53"/>
+    <text x="150" y="345" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">0</text>
+    <text x="150" y="430" font-size="25" fill="#243b53" text-anchor="middle">설계</text>
+    <circle cx="350" cy="330" r="42" fill="#243b53"/>
+    <text x="350" y="345" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="350" y="430" font-size="25" fill="#243b53" text-anchor="middle">프론트</text>
+    <circle cx="550" cy="330" r="42" fill="#243b53"/>
+    <text x="550" y="345" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="550" y="430" font-size="25" fill="#243b53" text-anchor="middle">백엔드</text>
+    <circle cx="750" cy="330" r="42" fill="#243b53"/>
+    <text x="750" y="345" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="750" y="430" font-size="25" fill="#243b53" text-anchor="middle">푸시·데모</text>
+    <circle cx="950" cy="330" r="52" fill="#f0b429"/>
+    <text x="950" y="343" font-size="30" font-weight="bold" fill="#102a43" text-anchor="middle">심사</text>
+    <text x="950" y="440" font-size="25" fill="#243b53" text-anchor="middle">토스 앱 테스트 대기</text>
+  </g>
+  <text x="80" y="550" font-family="sans-serif" font-size="26" fill="#486581">다음 걸음: 토스 앱에서 테스트 푸시를 열어 한 번 실행하기</text>
+</svg>

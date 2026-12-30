@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#102a43"/>
+  <text x="80" y="110" font-family="sans-serif" font-size="54" font-weight="bold" fill="#ffffff">영어마디</text>
+  <text x="80" y="165" font-family="sans-serif" font-size="30" fill="#bcccdc">Chunk Expressions · 2026-12-30 일지</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="80" y="260" width="300" height="170" rx="24" fill="#243b53"/>
+    <text x="230" y="330" font-size="34" font-weight="bold" fill="#ffffff">라이브러리 빌더</text>
+    <text x="230" y="380" font-size="24" fill="#bcccdc">표현을 모아 만든다</text>
+    <text x="415" y="360" font-size="44" fill="#f0b429">→</text>
+    <rect x="450" y="260" width="300" height="170" rx="24" fill="#243b53"/>
+    <text x="600" y="330" font-size="34" font-weight="bold" fill="#ffffff">청크 사운드패드</text>
+    <text x="600" y="380" font-size="24" fill="#bcccdc">듣고 따라 말한다</text>
+    <text x="785" y="360" font-size="44" fill="#f0b429">→</text>
+    <rect x="820" y="260" width="300" height="170" rx="24" fill="#f0b429"/>
+    <text x="970" y="330" font-size="34" font-weight="bold" fill="#102a43">앱인토스</text>
+    <text x="970" y="380" font-size="24" fill="#102a43">심사 문 앞까지</text>
+  </g>
+  <text x="80" y="545" font-family="sans-serif" font-size="26" fill="#d9e2ec">멈춰 있던 부품 셋이 하나의 서비스로 이어진 날</text>
+</svg>
