@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="색색의 태그가 붙은 노트와 사진 상자가 정리된 선반">
+<rect width="1600" height="900" fill="#e8f0ee"/>
+<rect x="0" y="690" width="1600" height="210" fill="#355c5f"/>
+<g stroke="#263238" stroke-width="9">
+<rect x="170" y="250" width="330" height="440" rx="20" fill="#fffaf0"/>
+<rect x="560" y="190" width="330" height="500" rx="20" fill="#ffffff"/>
+<rect x="950" y="280" width="430" height="410" rx="20" fill="#f6d8a8"/>
+</g>
+<path d="M225 350h220M225 420h180M225 490h205" stroke="#9db8b4" stroke-width="16" stroke-linecap="round"/>
+<path d="M615 300h220M615 370h180M615 440h205M615 510h150" stroke="#9db8b4" stroke-width="16" stroke-linecap="round"/>
+<g>
+<rect x="1010" y="350" width="140" height="105" fill="#7fb3b0" stroke="#263238" stroke-width="7"/>
+<rect x="1180" y="350" width="140" height="105" fill="#e58e6a" stroke="#263238" stroke-width="7"/>
+<rect x="1010" y="490" width="140" height="105" fill="#f2c14e" stroke="#263238" stroke-width="7"/>
+<rect x="1180" y="490" width="140" height="105" fill="#a8c686" stroke="#263238" stroke-width="7"/>
+<circle cx="1055" cy="385" r="18" fill="#fff3c4"/><path d="M1010 455 L1075 395 L1115 435 L1140 410 L1150 455Z" fill="#355c5f"/>
+<circle cx="1225" cy="385" r="18" fill="#fff3c4"/><path d="M1180 455 L1245 395 L1285 435 L1310 410 L1320 455Z" fill="#7a3b2e"/>
+</g>
+<g font-family="sans-serif" font-size="0">
+<path d="M420 300 l150 -45 28 72 -150 45Z" fill="#d95d39" stroke="#263238" stroke-width="7"/>
+<path d="M800 250 l150 -45 28 72 -150 45Z" fill="#2e6f73" stroke="#263238" stroke-width="7"/>
+<path d="M430 560 l150 -45 28 72 -150 45Z" fill="#f2c14e" stroke="#263238" stroke-width="7"/>
+<path d="M1240 300 l150 -45 28 72 -150 45Z" fill="#7fb3b0" stroke="#263238" stroke-width="7"/>
+</g>
+<g fill="#fff"><circle cx="455" cy="282" r="13"/><circle cx="835" cy="232" r="13"/><circle cx="465" cy="542" r="13"/><circle cx="1275" cy="282" r="13"/></g>
+<circle cx="1410" cy="150" r="72" fill="#f2a541"/>
+<path d="M120 150 q90 -70 180 0 q90 70 180 0" fill="none" stroke="#d95d39" stroke-width="14" stroke-linecap="round"/>
+</svg>
